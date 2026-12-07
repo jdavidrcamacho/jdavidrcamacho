@@ -2,7 +2,7 @@
 
 ---
 
-As an astronomer I have a wide experience on python and C++ while also learning ruby, julia and COBOL for fun.
+I have a wide experience on python while also learning C++, ruby, julia and COBOL for fun.
 
 If you wish to know a bit more about me feel free to check my works [here](https://scholar.google.com/citations?user=siFDifoAAAAJ) or [here](https://oeis.org/A308619)!
 

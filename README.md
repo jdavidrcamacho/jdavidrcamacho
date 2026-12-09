@@ -83,16 +83,14 @@ You can find more of my work here:
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jdavidrcamacho&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jdavidrcamacho&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
+  <img width="360" src="./profile/stats.svg" alt="Public GitHub contributions, including stars, commits, pull requests, and issues" />
+  <img width="360" src="./profile/top-langs.svg" alt="Five most used languages by code volume in public GitHub repositories" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jdavidrcamacho&theme=transparent&hide_border=true" />
-</p>
+[View contribution activity on GitHub](https://github.com/jdavidrcamacho#js-contribution-activity)
 
 ---
 

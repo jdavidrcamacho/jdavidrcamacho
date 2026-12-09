@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="90" viewBox="0 0 360 90">
+  <rect x="0.5" y="0.5" width="359" height="89" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="20" y="34" fill="#1f2328" font-family="sans-serif" font-size="16" font-weight="600">Languages in Public Repositories</text>
+  <text x="20" y="62" fill="#59636e" font-family="sans-serif" font-size="14">Awaiting the first stats update.</text>
+</svg>

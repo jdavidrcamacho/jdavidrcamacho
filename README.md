@@ -54,19 +54,8 @@ Currently I work on developing machine learning algorithms and models for cybers
 ![PDDL](https://img.shields.io/badge/PDDL-555555?style=for-the-badge)
 ![Plankalkül](https://img.shields.io/badge/Plankalk%C3%BCl-4B0082?style=for-the-badge)
 
----
 
-## 📂 Selected Open Source Projects
-
-| Project | Description |
-| :--- | :--- |
-| [**tedi**](https://github.com/jdavidrcamacho/tedi) | Gaussian and Student-t processes |
-| [**gpyrn**](https://github.com/jdavidrcamacho/gpyrn) | Gaussian process regression networks |
-| [**artgpn**](https://github.com/jdavidrcamacho/artgpn) | Artificial Gaussian process networks |
-| [**StarSearch**](https://github.com/jdavidrcamacho/StarSearch) | Stellar spectra archive search |
-| [**justTESSit**](https://github.com/jdavidrcamacho/justTESSit) | TESS observation planning |
-
-Explore my [repositories](https://github.com/jdavidrcamacho?tab=repositories) for more projects, experiments, and ideas.
+Explore my [repositories](https://github.com/jdavidrcamacho?tab=repositories) for projects, experiments, and ideas.
 
 ---
 
